@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Research direction: Steve Altes and Remy Altes. Mathematics, computation, code, writing, and initial self-review: Perplexity Computer. Please cite the version consulted."
+title: "Random-cluster connectivity on chains of vertex pairs"
+authors:
+  - family-names: Altes
+    given-names: Steve
+  - family-names: Altes
+    given-names: Remy
+version: "1.0"
+date-released: 2026-12-16
+repository-code: "https://github.com/SteveAltes/random-cluster-chains"
+url: "https://github.com/SteveAltes/random-cluster-chains/releases/tag/v1.0"
+abstract: "A transfer-matrix proof of nonnegative correlation for within-pair connectivity events on trees of vertex pairs, with a coefficientwise certificate and exact symbolic checks."
+keywords:
+  - random-cluster model
+  - connectivity
+  - transfer matrices
+  - positive correlation

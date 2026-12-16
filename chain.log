@@ -1,0 +1,11 @@
+A 14 positive monomials
+W+det 44 positive monomials
+PASS: transfer table, row and determinant identities
+m = 1 ordered subsets = 16 C = q**5 + 4*q**4
+m = 2 ordered subsets = 256 C = q**7 + 7*q**6 + 12*q**5
+m = 3 ordered subsets = 4096 C = q**9 + 10*q**8 + 31*q**7 + 22*q**6 - 20*q**5 + 16*q**4
+m = 4 ordered subsets = 65536 C = q**11 + 13*q**10 + 59*q**9 + 95*q**8 - 16*q**7 - 88*q**6 + 96*q**5
+m = 5 ordered subsets = 1048576 C = q**13 + 16*q**12 + 96*q**11 + 246*q**10 + 151*q**9 - 326*q**8 - 136*q**7 + 464*q**6 - 176*q**5 + 64*q**4
+PASS: unequal activities and rungs, m = 1 subsets = 64
+PASS: unequal activities and rungs, m = 2 subsets = 2048
+PASS: unequal activities and rungs, m = 3 subsets = 65536
